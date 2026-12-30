@@ -92,6 +92,9 @@ The script outputs:
 - **Web Dashboard:** Open `inflation dashboard - secondery view.html` in any modern browser. Toggle between **English** and **العربية** in the header. *(Note: Chart.js 4.4.1 and the Cairo font load from CDN, so an active internet connection is recommended.)*
 
 ---
+## Team and contribution
+
+This was a team graduation project. We built the whole pipeline together, from the Excel data layer and the Python analysis to the Power BI report, the HTML dashboard and the presentation. This repository is the shared work of the team.
 
 ## License & Attribution
 
