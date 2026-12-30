@@ -17,6 +17,12 @@
 
 ## 📑 Contents
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=Jump+to+any+section;9+sections+%C2%B7+under+a+minute+to+read" alt="" />
+
+</div>
+
 - [🎯 The question](#-the-question)
 - [📊 At a glance](#-at-a-glance)
 - [🗂️ The repository](#️-the-repository)
@@ -52,6 +58,12 @@ Ten steps built from the numbers, not from feeling.
 
 ## 📊 At a glance
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=November+2026+%C2%B7+301.0+index+%C2%B7+14.1%25+annual" alt="" />
+
+</div>
+
 *As of November 2026.*
 
 | | |
@@ -71,6 +83,12 @@ Ten steps built from the numbers, not from feeling.
 
 ## 🗂️ The repository
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=5+files+%C2%B7+Excel%2C+Python%2C+Power+BI%2C+HTML%2C+PDF" alt="" />
+
+</div>
+
 📊 **`clean Egypt_CPI.xlsx`** — the data and verification layer. The cleaned master dataset, plus a pivot-table analysis sheet.
 
 🐍 **`inflation_analysis.py`** — the reproducible analysis. Recomputes every headline, division, food and urban/rural metric from the raw index and weights.
@@ -84,6 +102,12 @@ Ten steps built from the numbers, not from feeling.
 ---
 
 ## 🔍 Key findings
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=4+findings+%C2%B7+the+driver+changed+in+2026" alt="" />
+
+</div>
 
 ### 📈 The index tripled in 95 months
 
@@ -126,6 +150,12 @@ Across the 87 comparable months from September 2019, rural inflation was higher 
 
 ## ⚖️ The caveat we did not hide
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=A+0.4+point+gap%2C+explained+not+hidden" alt="" />
+
+</div>
+
 > [!WARNING]
 > Multiplying the fixed 2018/19 basket weights by November 2026 annual changes gives contributions that add to **14.5 points** against a **14.1%** headline — a gap of **0.4**.
 >
@@ -136,6 +166,12 @@ Both numbers are shown in the report, with the gap explained. The ranking of the
 ---
 
 ## 💡 Ten steps for a household
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=10+steps+a+family+can+actually+use" alt="" />
+
+</div>
 
 The analysis ends where it should: with what a family can do.
 
@@ -158,6 +194,12 @@ The analysis ends where it should: with what a family can do.
 ---
 
 ## ▶️ How to run
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=Two+commands+and+it+reproduces+every+number" alt="" />
+
+</div>
 
 <details>
 <summary><b>🐍 The Python analysis</b></summary>
@@ -188,6 +230,12 @@ Open the HTML dashboard in any modern browser. It loads Chart.js and the Cairo f
 
 ## 📦 Data
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=20%2C407+rows+%C2%B7+95+months+%C2%B7+3+scopes" alt="" />
+
+</div>
+
 > **Source:** Central Agency for Public Mobilization and Statistics (CAPMAS), rebased to 2018/19 = 100.
 
 January to August 2019 is back-spliced from the 2010 series to the 2018/19 base, with rural figures recovered through 2020 year-over-year rates.
@@ -206,6 +254,8 @@ Each row covers one scope only, so urban and rural are directly comparable.
 ## 👥 Team
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=760&lines=Four+people%2C+one+pipeline%2C+first+place" alt="" />
 
 ### 🥇 First place — Graduation Project
 
