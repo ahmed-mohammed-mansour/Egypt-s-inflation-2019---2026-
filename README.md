@@ -7,8 +7,7 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
-
-### First place
+![First Place](https://img.shields.io/badge/First%20Place-Graduation%20Project-C9A227?style=flat-square)
 
 </div>
 
@@ -16,17 +15,17 @@
 
 ---
 
-## Contents
+## 📑 Contents
 
-- [The question](#-the-question)
-- [At a glance](#-at-a-glance)
-- [The repository](#-the-repository)
-- [Key findings](#-key-findings)
-- [The caveat we did not hide](#-the-caveat-we-did-not-hide)
-- [Ten steps for a household](#-ten-steps-for-a-household)
-- [How to run](#-how-to-run)
-- [Data](#-data)
-- [Team](#-team)
+- [🎯 The question](#-the-question)
+- [📊 At a glance](#-at-a-glance)
+- [🗂️ The repository](#️-the-repository)
+- [🔍 Key findings](#-key-findings)
+- [⚖️ The caveat we did not hide](#️-the-caveat-we-did-not-hide)
+- [💡 Ten steps for a household](#-ten-steps-for-a-household)
+- [▶️ How to run](#️-how-to-run)
+- [📦 Data](#-data)
+- [👥 Team](#-team)
 
 ---
 
@@ -34,19 +33,19 @@
 
 Egypt's inflation has dominated every household budget since 2019. The headline number appears in the news every month, but it answers none of the questions that matter at the kitchen table:
 
-**How fast are prices actually rising, and is that speed changing?**
+**❓ How fast are prices actually rising, and is that speed changing?**
 Ninety-five months of index levels answer it. One headline rate does not.
 
-**Which divisions are driving it, and is the driver still the same one?**
+**🧩 Which divisions are driving it, and is the driver still the same one?**
 Weights and contributions, division by division, in 2023 and again in 2026.
 
-**What has it cost a family in real purchasing power?**
+**💸 What has it cost a family in real purchasing power?**
 The index restated as what 100 EGP actually buys.
 
-**Does it look the same in rural and urban Egypt?**
+**🏙️ Does it look the same in rural and urban Egypt?**
 Three scopes kept separate and directly comparable.
 
-**And what can a household actually do about it?**
+**🛠️ And what can a household actually do about it?**
 Ten steps built from the numbers, not from feeling.
 
 ---
@@ -57,13 +56,13 @@ Ten steps built from the numbers, not from feeling.
 
 | | |
 | :--- | :--- |
-| **Headline CPI index** | **301.0** &nbsp;·&nbsp; 2018/19 = 100 |
-| **Annual inflation (YoY)** | **14.1%** &nbsp;·&nbsp; urban 14.3% &nbsp;·&nbsp; rural 13.9% |
-| **Monthly inflation (MoM)** | **1.66%** over October 2026 |
-| **Peak annual inflation** | **40.3%** &nbsp;·&nbsp; September 2023 |
-| **Cumulative rise since Jan 2019** | **206%** — from 98.4 to 301.0 |
-| **Real value of 100 EGP** | **32.69 EGP** at January 2019 prices |
-| **Divisions above headline** | **6 of 12** |
+| 📈 **Headline CPI index** | **301.0** &nbsp;·&nbsp; 2018/19 = 100 |
+| 📅 **Annual inflation (YoY)** | **14.1%** &nbsp;·&nbsp; urban 14.3% &nbsp;·&nbsp; rural 13.9% |
+| 🗓️ **Monthly inflation (MoM)** | **1.66%** over October 2026 |
+| 🔺 **Peak annual inflation** | **40.3%** &nbsp;·&nbsp; September 2023 |
+| 🚀 **Cumulative rise since Jan 2019** | **206%** — from 98.4 to 301.0 |
+| 💰 **Real value of 100 EGP** | **32.69 EGP** at January 2019 prices |
+| ⚖️ **Divisions above headline** | **6 of 12** |
 
 > [!IMPORTANT]
 > Inflation has fallen 26 points from its peak. **Prices are not falling — they are rising more slowly.**
@@ -72,54 +71,54 @@ Ten steps built from the numbers, not from feeling.
 
 ## 🗂️ The repository
 
-**`clean Egypt_CPI.xlsx`** — the data and verification layer. The cleaned master dataset, plus a pivot-table analysis sheet.
+📊 **`clean Egypt_CPI.xlsx`** — the data and verification layer. The cleaned master dataset, plus a pivot-table analysis sheet.
 
-**`inflation_analysis.py`** — the reproducible analysis. Recomputes every headline, division, food and urban/rural metric from the raw index and weights.
+🐍 **`inflation_analysis.py`** — the reproducible analysis. Recomputes every headline, division, food and urban/rural metric from the raw index and weights.
 
-**`Inflation Dashboard.pbix`** — the primary dashboard. KPI cards, drill-down from headline to sub-group, four filters.
+📈 **`Inflation Dashboard.pbix`** — the primary dashboard. KPI cards, drill-down from headline to sub-group, four filters.
 
-**`inflation dashboard - secondery view.html`** — the secondary web view. A self-contained page that runs in any browser, with an Arabic interface alongside the English one.
+🌐 **`inflation dashboard - secondery view.html`** — the secondary web view. A self-contained page that runs in any browser, with an Arabic interface alongside the English one.
 
-**`Report.pdf`** — the executive report. Data scope, pipeline, findings, the caveat, and the ten recommendations.
+📄 **`Report.pdf`** — the executive report. Data scope, pipeline, findings, the caveat, and the ten recommendations.
 
 ---
 
 ## 🔍 Key findings
 
-### The index tripled in 95 months
+### 📈 The index tripled in 95 months
 
 From **98.4** in January 2019 to **301.0** in November 2026. Annual inflation peaked at **40.3%** in September 2023 and has since fallen to 14.1% — still above the 12.2% of January 2019.
 
-### Food built the surge, and it is still the largest contributor
+### 🍞 Food built the surge, and it is still the largest contributor
 
 Since January 2020 the index gained **195.8 points**. Food and beverages alone added **82.5** of them — **42% of the entire increase** — ahead of housing (24.4), health care (15.3), tobacco (13.2), transport (12.5) and restaurants (11.1).
 
 > [!NOTE]
 > In 2023, food drove **64.09%** of annual inflation. Within food, meat and poultry alone accounted for **37.59%**, and the five largest food groups together made up **83.88%**.
 
-### But the driver has changed
+### 🔄 But the driver has changed
 
 By November 2026 food is no longer the fastest-rising division.
 
 | Division | Annual change |
 | :--- | ---: |
-| Housing, electricity and gas | **22.2%** |
-| Education | **20.0%** |
-| Furnishings and home equipment | **18.1%** |
-| Culture and recreation | **16.2%** |
-| Transport | **14.8%** |
-| Restaurants and hotels | **14.3%** |
-| Clothing and footwear | **14.1%** |
-| Food and beverages | **12.8%** |
+| 🏠 Housing, electricity and gas | **22.2%** |
+| 🎓 Education | **20.0%** |
+| 🛋️ Furnishings and home equipment | **18.1%** |
+| 🎭 Culture and recreation | **16.2%** |
+| 🚌 Transport | **14.8%** |
+| 🍽️ Restaurants and hotels | **14.3%** |
+| 👕 Clothing and footwear | **14.1%** |
+| 🥖 Food and beverages | **12.8%** |
 
 > [!TIP]
 > **Six of twelve divisions** are now rising faster than the headline — and food is not one of them.
 
-### Inside food, vegetables broke away
+### 🥬 Inside food, vegetables broke away
 
 Vegetables rose **40.5%** in a year against **12.4%** for meat and poultry — a gap of **28 points inside the same division**.
 
-### Rural led the surge; urban leads now
+### 🏙️ Rural led the surge; urban leads now
 
 Across the 87 comparable months from September 2019, rural inflation was higher in **45 of them**. But urban inflation has been higher **every month since March 2024**. The gap is usually small, and it moves.
 
@@ -140,28 +139,28 @@ Both numbers are shown in the report, with the gap explained. The ranking of the
 
 The analysis ends where it should: with what a family can do.
 
-**Protect what you have**
+### 🛡️ Protect what you have
 
-1. **Do not hold your savings in cash.** Inflation erodes it — move it into assets that hold value.
-2. **Set a monthly budget and keep to it.** Essentials, extras and savings, so you know where it goes.
-3. **Build an emergency fund** covering three to six months of expenses.
-4. **Do not buy just because it is discounted.** Ask whether you need it now.
-5. **Avoid consumer debt.** No instalments on things that earn you nothing.
+1. 💵 **Do not hold your savings in cash.** Inflation erodes it — move it into assets that hold value.
+2. 📋 **Set a monthly budget and keep to it.** Essentials, extras and savings, so you know where it goes.
+3. 🏦 **Build an emergency fund** covering three to six months of expenses.
+4. 🏷️ **Do not buy just because it is discounted.** Ask whether you need it now.
+5. 🚫 **Avoid consumer debt.** No instalments on things that earn you nothing.
 
-**Make your money go further**
+### 💰 Make your money go further
 
-6. **Track and compare prices.** They differ from place to place, and the difference adds up.
-7. **Invest in your skills.** Anything that raises your income beats any return you will find.
-8. **Do not put everything in one place.** Spread savings across assets.
-9. **Save first, then spend.** Move savings aside the day you are paid.
-10. **Think long term.** Rushed decisions lose money; planning builds it.
+6. 🛒 **Track and compare prices.** They differ from place to place, and the difference adds up.
+7. 📚 **Invest in your skills.** Anything that raises your income beats any return you will find.
+8. 🧺 **Do not put everything in one place.** Spread savings across assets.
+9. 🪙 **Save first, then spend.** Move savings aside the day you are paid.
+10. 🎯 **Think long term.** Rushed decisions lose money; planning builds it.
 
 ---
 
 ## ▶️ How to run
 
 <details>
-<summary><b>The Python analysis</b></summary>
+<summary><b>🐍 The Python analysis</b></summary>
 
 <br/>
 
@@ -175,7 +174,7 @@ It prints the headline index, annual and monthly change, cumulative change since
 </details>
 
 <details>
-<summary><b>The dashboards</b></summary>
+<summary><b>📊 The dashboards</b></summary>
 
 <br/>
 
@@ -187,7 +186,7 @@ Open the HTML dashboard in any modern browser. It loads Chart.js and the Cairo f
 
 ---
 
-## 📊 Data
+## 📦 Data
 
 > **Source:** Central Agency for Public Mobilization and Statistics (CAPMAS), rebased to 2018/19 = 100.
 
@@ -195,10 +194,10 @@ January to August 2019 is back-spliced from the 2010 series to the 2018/19 base,
 
 | | |
 | :--- | :--- |
-| **Rows** | 20,407 |
-| **Months** | 95 — January 2019 to November 2026 |
-| **Scopes** | Total, urban, rural |
-| **Hierarchy** | Headline → division (12) → group → sub-group |
+| 🔢 **Rows** | 20,407 |
+| 🗓️ **Months** | 95 — January 2019 to November 2026 |
+| 🗺️ **Scopes** | Total, urban, rural |
+| 🧱 **Hierarchy** | Headline → division (12) → group → sub-group |
 
 Each row covers one scope only, so urban and rural are directly comparable.
 
@@ -208,11 +207,19 @@ Each row covers one scope only, so urban and rural are directly comparable.
 
 <div align="center">
 
-**Ahmed Mansour** · Abdallah Saad · Mahmoud Abo Seeda · Saad Ezzat
+### 🥇 First place — Graduation Project
+
+Ahmed Mansour
+<br/>
+Abdallah Saad
+<br/>
+Mahmoud Abo Seeda
+<br/>
+Saad Ezzat
 
 </div>
 
-This was a team graduation project. We built the whole pipeline together, from the Excel data layer and the Python analysis to the Power BI report, the HTML dashboard and the presentation. This repository is the shared work of the team.
+This was a team graduation project, and it took first place. We built the whole pipeline together, from the Excel data layer and the Python analysis to the Power BI report, the HTML dashboard and the presentation. This repository is the shared work of the team.
 
 ---
 
