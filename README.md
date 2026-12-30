@@ -1,10 +1,8 @@
 <div align="center">
 
-# Egypt Inflation Dashboard
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E2D,100:1B4B5A&height=190&section=header&text=Egypt%20Inflation%20Dashboard&fontSize=44&fontColor=ffffff&desc=From%2020%2C000%20rows%20to%20a%20decision&descAlignY=70&descSize=18&animation=fadeIn" width="100%" alt="Egypt Inflation Dashboard" />
 
-**Ninety-five months of Egyptian prices — from 20,000 rows to a decision.**
-
-An end-to-end analysis of Egypt's Consumer Price Index · January 2019 – November 2026
+<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=20&duration=3200&pause=900&color=1B4B5A&center=true&vCenter=true&width=760&lines=95+months+of+CPI+data+%C2%B7+Jan+2019+%E2%80%93+Nov+2026;14.1%25+annual+inflation+%C2%B7+301.0+index+%C2%B7+6+of+12+divisions+above;From+20%2C000+rows+to+a+decision" alt="Egypt Inflation Dashboard" />
 
 ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -16,55 +14,69 @@ An end-to-end analysis of Egypt's Consumer Price Index · January 2019 – Novem
 
 ![Egypt Inflation Dashboard](dashboard.jpg)
 
+<div align="center">
+
+**14.1%** annual inflation · **301.0** CPI index · **32.69 EGP** the real value of 100 EGP
+
+</div>
+
+---
+
+## 🧭 Contents
+
+| | | |
+| :--- | :--- | :--- |
+| [📌 The question](#-the-question) | [🔢 At a glance](#-at-a-glance) | [🗂️ The repository](#️-the-repository) |
+| [🔍 Key findings](#-key-findings) | [⚖️ The caveat](#️-the-caveat-we-did-not-hide) | [💡 Ten steps](#-ten-steps-for-a-household) |
+| [▶️ How to run](#️-how-to-run) | [📊 Data](#-data) | [👥 Team](#-team) |
+
 ---
 
 ## 📌 The question
 
 Egypt's inflation has dominated every household budget since 2019. The headline number appears in the news every month, but it answers none of the questions that matter at the kitchen table:
 
-- 📈 How fast are prices actually rising, and is that speed changing?
-- 🎯 Which divisions are driving it, and is the driver still the same one?
-- 💸 What has it cost an ordinary family in real purchasing power?
-- 🏙️ Does it look the same in rural and urban Egypt?
-- 🧭 And what can a household actually do about it?
-
-This project answers those five questions from the primary data, in one reproducible pipeline.
+| | Question | What it takes to answer it |
+| :---: | :--- | :--- |
+| 📈 | How fast are prices actually rising, and is that speed changing? | 95 months of index levels, not one headline rate |
+| 🎯 | Which divisions are driving it, and is the driver still the same one? | Weights and contributions, division by division |
+| 💸 | What has it cost a family in real purchasing power? | The index restated as what 100 EGP buys |
+| 🏙️ | Does it look the same in rural and urban Egypt? | Three scopes kept separate and comparable |
+| 🧭 | And what can a household actually do about it? | Ten steps built from the numbers |
 
 ---
 
-## 🔢 Headline numbers
+## 🔢 At a glance
 
 *As of November 2026.*
 
-> [!IMPORTANT]
-> **The index reached 301.0**, up from 98.4 in January 2019 — a **206%** rise in 95 months.
->
-> **Annual inflation is 14.1%** (urban 14.3%, rural 13.9%), down from a peak of **40.3%** in September 2023.
->
-> **100 EGP today buys what 32.69 EGP bought** in January 2019.
+| 📈 **301.0** | 💸 **32.69 EGP** | 🎯 **6 of 12** |
+| :---: | :---: | :---: |
+| **Headline CPI index**<br/>2018/19 = 100 | **What 100 EGP buys today**<br/>at January 2019 prices | **Divisions rising faster**<br/>than the 14.1% headline |
+
+<br/>
 
 | | |
 | :--- | :--- |
-| **Headline CPI index** | **301.0** · 2018/19 = 100 |
 | **Annual inflation (YoY)** | **14.1%** · urban 14.3% · rural 13.9% |
 | **Monthly inflation (MoM)** | **1.66%** over October 2026 |
 | **Peak annual inflation** | **40.3%** · September 2023 · rural 42.6% · urban 38.0% |
-| **Real value of 100 EGP** | **32.69 EGP** at January 2019 prices |
-| **Divisions above headline** | **6 of 12** |
+| **Cumulative rise since Jan 2019** | **206%** — from 98.4 to 301.0 |
 
-> 💬 Inflation has fallen 26 points from its peak. **Prices are not falling. They are rising more slowly.**
+> [!IMPORTANT]
+> **Inflation has fallen 26 points from its peak. Prices are not falling — they are rising more slowly.**
 
 ---
 
-## 🗂️ What is in this repository
+## 🗂️ The repository
 
-| File | Role |
-| :--- | :--- |
-| `clean Egypt_CPI.xlsx` | **Data and verification layer** — the cleaned master dataset, plus a pivot-table analysis sheet |
-| `inflation_analysis.py` | **Reproducible analysis** — recomputes every headline, division, food and urban/rural metric from the raw index and weights |
-| `Inflation Dashboard.pbix` | **Primary dashboard** — KPI cards, drill-down from headline to sub-group, four filters |
-| `inflation dashboard - secondery view.html` | **Secondary web view** — bilingual English / العربية with RTL layout |
-| `Report.pdf` | **Executive report** — data scope, pipeline, findings, the caveat, and ten recommendations |
+| | File | Role |
+| :---: | :--- | :--- |
+| 📗 | `clean Egypt_CPI.xlsx` | **Data and verification layer** — the cleaned master dataset, plus a pivot-table analysis sheet |
+| 🐍 | `inflation_analysis.py` | **Reproducible analysis** — recomputes every headline, division, food and urban/rural metric from the raw index and weights |
+| 📊 | `Inflation Dashboard.pbix` | **Primary dashboard** — KPI cards, drill-down from headline to sub-group, four filters |
+| 🌐 | `inflation dashboard - secondery view.html` | **Secondary web view** — bilingual English / العربية with RTL layout |
+| 📄 | `Report.pdf` | **Executive report** — data scope, pipeline, findings, the caveat, and ten recommendations |
 
 ---
 
@@ -78,11 +90,23 @@ From **98.4** in January 2019 to **301.0** in November 2026. Annual inflation pe
 
 Since January 2020 the index gained **195.8 points**. Food and beverages alone added **82.5** of them — **42% of the entire increase** — ahead of housing (24.4), health care (15.3), tobacco (13.2), transport (12.5) and restaurants (11.1).
 
-In 2023, food drove **64.09%** of annual inflation. Within food, **meat and poultry alone accounted for 37.59%**, and the five largest food groups together made up **83.88%**.
+> [!NOTE]
+> In 2023, food drove **64.09%** of annual inflation. Within food, **meat and poultry alone accounted for 37.59%**, and the five largest food groups together made up **83.88%**.
 
 ### 🔄 But the driver has changed
 
-By November 2026 food is no longer the fastest-rising division. **Housing, electricity and gas (22.2%)** and **education (20.0%)** now lead, followed by furnishings (18.1%), culture and recreation (16.2%) and transport (14.8%). Food sits at **12.8%**, below the 14.1% headline.
+By November 2026 food is no longer the fastest-rising division.
+
+| Division | Annual change |
+| :--- | ---: |
+| 🏠 Housing, electricity and gas | **22.2%** |
+| 🎓 Education | **20.0%** |
+| 🛋️ Furnishings and home equipment | **18.1%** |
+| 🎭 Culture and recreation | **16.2%** |
+| 🚌 Transport | **14.8%** |
+| 🍽️ Restaurants and hotels | **14.3%** |
+| 👕 Clothing and footwear | **14.1%** |
+| 🍞 Food and beverages | **12.8%** |
 
 > [!TIP]
 > **Six of twelve divisions** are now rising faster than the headline — and food is not one of them.
@@ -114,25 +138,32 @@ The analysis ends where it should: with what a family can do.
 
 **🛡️ Protect what you have**
 
-1. **Do not hold your savings in cash.** Inflation erodes it. Move it into assets that hold value.
-2. **Set a monthly budget and keep to it.** Split income into essentials, extras and savings.
-3. **Build an emergency fund** covering three to six months of expenses.
-4. **Do not buy just because it is discounted.** Ask whether you need it now.
-5. **Avoid consumer debt.** No instalments on things that earn you nothing.
+| | Step | |
+| :---: | :--- | :--- |
+| 1️⃣ | **Do not hold your savings in cash** | Inflation erodes it — move it into assets that hold value |
+| 2️⃣ | **Set a monthly budget and keep to it** | Essentials, extras and savings, so you know where it goes |
+| 3️⃣ | **Build an emergency fund** | Three to six months of expenses |
+| 4️⃣ | **Do not buy just because it is discounted** | Ask whether you need it now |
+| 5️⃣ | **Avoid consumer debt** | No instalments on things that earn you nothing |
 
 **📈 Make your money go further**
 
-6. **Track and compare prices.** They differ from place to place, and the difference adds up.
-7. **Invest in your skills.** Anything that raises your income beats any return you will find.
-8. **Do not put everything in one place.** Spread savings across assets.
-9. **Save first, then spend.** Move savings aside the day you are paid.
-10. **Think long term.** Rushed decisions lose money; planning builds it.
+| | Step | |
+| :---: | :--- | :--- |
+| 6️⃣ | **Track and compare prices** | They differ from place to place, and it adds up |
+| 7️⃣ | **Invest in your skills** | Anything that raises your income beats any return |
+| 8️⃣ | **Do not put everything in one place** | Spread savings across assets |
+| 9️⃣ | **Save first, then spend** | Move savings aside the day you are paid |
+| 🔟 | **Think long term** | Rushed decisions lose money; planning builds it |
 
 ---
 
 ## ▶️ How to run
 
-**The analysis**
+<details>
+<summary><b>🐍 The Python analysis</b></summary>
+
+<br/>
 
 ```bash
 pip install openpyxl
@@ -141,25 +172,56 @@ python3 inflation_analysis.py --data "clean Egypt_CPI.xlsx"
 
 It prints the headline index, annual and monthly change, cumulative change since January 2019, the real value of 100 EGP, division-level contributions, the divisions above the headline, the food sub-group ranking, and the urban/rural comparison.
 
-**The dashboards**
+</details>
 
-- 🖥️ Open `Inflation Dashboard.pbix` in **Power BI Desktop**.
-- 🌐 Open the HTML dashboard in any modern browser. It loads Chart.js and the Cairo font from a CDN, so it needs a connection.
+<details>
+<summary><b>📊 The dashboards</b></summary>
+
+<br/>
+
+- 🖥️ Open `Inflation Dashboard.pbix` in **Power BI Desktop**
+- 🌐 Open the HTML dashboard in any modern browser — it loads Chart.js and the Cairo font from a CDN, so it needs a connection
+
+</details>
 
 ---
 
 ## 📊 Data
 
-Source: **Central Agency for Public Mobilization and Statistics (CAPMAS)**, rebased to 2018/19 = 100. January to August 2019 is back-spliced from the 2010 series to the 2018/19 base, with rural figures recovered through 2020 year-over-year rates.
+> **Source:** Central Agency for Public Mobilization and Statistics (CAPMAS), rebased to 2018/19 = 100.
 
-Structure: **20,407 rows** across **95 months**, three geographic scopes (total, urban, rural), and a hierarchy of headline → division (12) → group → sub-group. Each row covers one scope only, so urban and rural are directly comparable.
+January to August 2019 is back-spliced from the 2010 series to the 2018/19 base, with rural figures recovered through 2020 year-over-year rates.
+
+| | |
+| :--- | :--- |
+| **Rows** | 20,407 |
+| **Months** | 95 · January 2019 – November 2026 |
+| **Scopes** | Total · Urban · Rural |
+| **Hierarchy** | Headline → Division (12) → Group → Sub-group |
+
+Each row covers one scope only, so urban and rural are directly comparable.
 
 ---
 
 ## 👥 Team
 
-**Ahmed Mansour** · Abdallah Saad · Mahmoud Abo Seeda · Saad Ezzat
+<div align="center">
+
+**Ahmed Mansour** 
+· Abdallah Saad 
+· Mahmoud Abo Seeda 
+· Saad Ezzat
+
+</div>
 
 This was a team graduation project. We built the whole pipeline together, from the Excel data layer and the Python analysis to the Power BI report, the HTML dashboard and the presentation. This repository is the shared work of the team.
 
-Data belongs to CAPMAS. The analysis, dashboards and report are shared for analytical and educational use.
+---
+
+<div align="center">
+
+<sub>Data belongs to CAPMAS. The analysis, dashboards and report are shared for analytical and educational use.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1E2D,100:1B4B5A&height=110&section=footer" width="100%" alt="" />
+
+</div>
