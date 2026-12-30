@@ -13,15 +13,13 @@
 
 ![Egypt Inflation Dashboard](dashboard.jpg)
 
----
-
-## 📑 Contents
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=Jump+to+any+section;9+sections+%C2%B7+under+a+minute+to+read" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## 📑 Contents
 
 - [🎯 The question](#-the-question)
 - [📊 At a glance](#-at-a-glance)
@@ -33,7 +31,11 @@
 - [📦 Data](#-data)
 - [👥 Team](#-team)
 
----
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
+
+</div>
 
 ## 🎯 The question
 
@@ -54,15 +56,13 @@ Three scopes kept separate and directly comparable.
 **🛠️ And what can a household actually do about it?**
 Ten steps built from the numbers, not from feeling.
 
----
-
-## 📊 At a glance
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=November+2026+%C2%B7+301.0+index+%C2%B7+14.1%25+annual" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## 📊 At a glance
 
 *As of November 2026.*
 
@@ -79,15 +79,13 @@ Ten steps built from the numbers, not from feeling.
 > [!IMPORTANT]
 > Inflation has fallen 26 points from its peak. **Prices are not falling — they are rising more slowly.**
 
----
-
-## 🗂️ The repository
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=5+files+%C2%B7+Excel%2C+Python%2C+Power+BI%2C+HTML%2C+PDF" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## 🗂️ The repository
 
 📊 **`clean Egypt_CPI.xlsx`** — the data and verification layer. The cleaned master dataset, plus a pivot-table analysis sheet.
 
@@ -99,15 +97,13 @@ Ten steps built from the numbers, not from feeling.
 
 📄 **`Report.pdf`** — the executive report. Data scope, pipeline, findings, the caveat, and the ten recommendations.
 
----
-
-## 🔍 Key findings
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=4+findings+%C2%B7+the+driver+changed+in+2026" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## 🔍 Key findings
 
 ### 📈 The index tripled in 95 months
 
@@ -146,15 +142,13 @@ Vegetables rose **40.5%** in a year against **12.4%** for meat and poultry — a
 
 Across the 87 comparable months from September 2019, rural inflation was higher in **45 of them**. But urban inflation has been higher **every month since March 2024**. The gap is usually small, and it moves.
 
----
-
-## ⚖️ The caveat we did not hide
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=A+0.4+point+gap%2C+explained+not+hidden" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## ⚖️ The caveat we did not hide
 
 > [!WARNING]
 > Multiplying the fixed 2018/19 basket weights by November 2026 annual changes gives contributions that add to **14.5 points** against a **14.1%** headline — a gap of **0.4**.
@@ -163,15 +157,13 @@ Across the 87 comparable months from September 2019, rural inflation was higher 
 
 Both numbers are shown in the report, with the gap explained. The ranking of the top two contributors is the same either way.
 
----
-
-## 💡 Ten steps for a household
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=10+steps+a+family+can+actually+use" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## 💡 Ten steps for a household
 
 The analysis ends where it should: with what a family can do.
 
@@ -191,15 +183,13 @@ The analysis ends where it should: with what a family can do.
 9. 🪙 **Save first, then spend.** Move savings aside the day you are paid.
 10. 🎯 **Think long term.** Rushed decisions lose money; planning builds it.
 
----
-
-## ▶️ How to run
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=Two+commands+and+it+reproduces+every+number" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## ▶️ How to run
 
 <details>
 <summary><b>🐍 The Python analysis</b></summary>
@@ -226,15 +216,13 @@ Open the HTML dashboard in any modern browser. It loads Chart.js and the Cairo f
 
 </details>
 
----
-
-## 📦 Data
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=14505C&center=true&vCenter=true&width=760&lines=20%2C407+rows+%C2%B7+95+months+%C2%B7+3+scopes" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
 
 </div>
+
+## 📦 Data
 
 > **Source:** Central Agency for Public Mobilization and Statistics (CAPMAS), rebased to 2018/19 = 100.
 
@@ -249,13 +237,15 @@ January to August 2019 is back-spliced from the 2010 series to the 2018/19 base,
 
 Each row covers one scope only, so urban and rural are directly comparable.
 
----
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A227,100:8A6D14&height=60&section=header&animation=twinkling" width="100%" alt="" />
+
+</div>
 
 ## 👥 Team
 
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Cairo&size=18&duration=3000&pause=800&color=C9A227&center=true&vCenter=true&width=760&lines=Four+people%2C+one+pipeline%2C+first+place" alt="" />
 
 ### 🥇 First place — Graduation Project
 
