@@ -4,12 +4,6 @@
 
 </div>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=200&section=header&text=Egypt%20Inflation%20%26%20Purchasing%20Power&fontSize=38&fontColor=ffffff&desc=2019%20%E2%80%93%202026&descAlignY=72&descSize=20&animation=fadeIn" width="100%" alt="Egypt Inflation and Purchasing Power Analysis 2019-2026" />
-
-</div>
-
 # 📉 Egypt Inflation & Purchasing Power Analysis (2019–2026)
 
 > **🏆 1st Place Winner — NTI Graduation Project**
@@ -21,34 +15,21 @@
 ![Web App](https://img.shields.io/badge/Web_App-Interactive_View-0F1830?style=for-the-badge&logo=html5&logoColor=white)
 
 ---
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
 
 ## 💡 The Core Question
 
-> *"If you pull a 100 EGP bill out of your pocket today, is it the same 100 EGP from 2019?"*
+> *"If you pull a 100 EGP bill out of your pocket today, is it the same 100 EGP from 2019?"*  
 > Same paper. Same color. Same design. **Completely different value.**
 
 By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EGP** in January 2019 prices — meaning what cost **100 EGP** in January 2019 requires **306 EGP** today.
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 📊 Executive Power BI Dashboard
 
 ![Egypt Inflation Power BI Dashboard](dashboard.jpg)
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 🔍 Key Analytical Findings (Jan 2019 – Nov 2026)
 
@@ -63,11 +44,7 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 | **Largest Historical Driver** | **Food & Beverages (42%)** | Lifted the CPI by 82.5 of 195.8 points since 2020 (64.09% of 2023 inflation) |
 | **Urban vs. Rural Shift** | **Urban 14.3% vs. Rural 13.9%** | Rural led during the surge (45 of 87 months); Urban led every month since March 2024 |
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 🏗️ End-to-End Pipeline Architecture
 
@@ -77,11 +54,7 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 4. **Interactive Web View (`inflation dashboard - secondery view.html`):** A standalone, self-contained page that runs in any modern browser, with an Arabic interface alongside the English one.
 5. **Executive Report (`Report.pdf`):** Data scope, pipeline, findings, the caveat, and the ten practical personal-finance recommendations.
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 📂 Repository Structure
 
@@ -96,11 +69,7 @@ Egypt-s-inflation-2019---2026-/
 └── README.md
 ```
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 🎯 10 Actionable Recommendations
 
@@ -115,22 +84,14 @@ Egypt-s-inflation-2019---2026-/
 9. **Save First** — Pay yourself first before discretionary spending.
 10. **Think Long-Term** — Base financial decisions on data, not short-term emotions.
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 📚 Data Source & Methodology Note
 
 * **Primary Source:** Central Agency for Public Mobilization and Statistics (**CAPMAS**) Monthly Consumer Price Index (Base 2018/2019 = 100).
 * **Methodology Transparency:** Division contributions are printed to one decimal and sum to **14.4 points** as printed (**14.5** before rounding). The **14.1%** headline is CAPMAS's own aggregation with reference-period weights; each contribution here is weight × annual change, a linear approximation of it. The 0.4-point gap follows from that approximation, not from rounding — it is set out in the report.
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A227,100:8A6D14&height=60&section=header&animation=twinkling" width="100%" alt="" />
-
-</div>
+---
 
 ## 👥 Team
 
@@ -142,11 +103,3 @@ Built with pride by our **1st-Place NTI Graduation Project Team**:
 - Saad Ezzat
 
 We built the whole pipeline together, from the Excel data layer and the Python analysis to the Power BI report, the HTML dashboard and the presentation. This repository is the shared work of the team.
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1B2B,100:14505C&height=110&section=footer" width="100%" alt="" />
-
-</div>
