@@ -12,7 +12,7 @@
 ![Tools](https://img.shields.io/badge/Excel-Data_Verification-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Analytics_%26_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-Executive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Web App](https://img.shields.io/badge/Web_App-Interactive_View-0F1830?style=for-the-badge&logo=html5&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_the_Dashboard-0F1830?style=for-the-badge&logo=html5&logoColor=white)](https://ahmed-mohammed-mansour.github.io/Egypt-s-inflation-2019---2026-/)
 
 ---
 
@@ -51,7 +51,7 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 1. **Excel (Single Source of Truth & Verification Layer):** Consolidated 95 months of CAPMAS monthly CPI data (2019–2026), linked the 2010 and 2018/19 series, recovered missing rural records, and documented every row's series origin.
 2. **Python Script (Repeatable Analytics Engine):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
 3. **Power BI (Interactive Executive Dashboard):** KPI cards, drill-down from headline to sub-group, and dynamic slicers for Region, Year, Month, and CPI Hierarchy Level.
-4. **Interactive Web View (`inflation dashboard - secondery view.html`):** A standalone, self-contained page that runs in any modern browser, with an Arabic interface alongside the English one.
+4. **Interactive Web View (`index.html`):** A standalone, self-contained page that runs in any modern browser, with an Arabic interface alongside the English one.
 5. **Executive Report (`Report.pdf`):** Data scope, pipeline, findings, the caveat, and the ten practical personal-finance recommendations.
 
 ---
@@ -63,7 +63,7 @@ Egypt-s-inflation-2019---2026-/
 ├── clean Egypt_CPI.xlsx                      # Master dataset (20,407 rows, CAPMAS series + computed columns)
 ├── inflation_analysis.py                     # Repeatable analytics script
 ├── Inflation Dashboard.pbix                  # The Power BI report
-├── inflation dashboard - secondery view.html # Interactive web view, Arabic + English
+├── index.html                                # Live web dashboard, Arabic + English
 ├── Report.pdf                                # The executive report
 ├── dashboard.jpg                             # Final dashboard screenshot
 └── README.md
@@ -83,6 +83,13 @@ Egypt-s-inflation-2019---2026-/
 8. **Diversify Assets** — Avoid concentration in a single asset class.
 9. **Save First** — Pay yourself first before discretionary spending.
 10. **Think Long-Term** — Base financial decisions on data, not short-term emotions.
+
+---
+
+## 🔗 Live Links
+
+* **Interactive web dashboard:** https://ahmed-mohammed-mansour.github.io/Egypt-s-inflation-2019---2026-/
+* **Repository:** https://github.com/ahmed-mohammed-mansour/Egypt-s-inflation-2019---2026-
 
 ---
 
